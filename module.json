@@ -1,0 +1,23 @@
+{
+    "name": "Notify",
+    "alias": "notify",
+    "description": "通用通知模块，提供短信、邮件、站内信、推送等通知能力",
+    "keywords": ["notify", "sms", "email", "push", "message"],
+    "version": "1.0.0",
+    "type": "foundation",
+    "priority": 20,
+    "source": "core",
+    "market_id": null,
+    "repository": null,
+    "requires": [],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Notify\\Providers\\NotifyServiceProvider"
+    ],
+    "files": []
+}
